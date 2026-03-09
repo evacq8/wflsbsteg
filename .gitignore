@@ -1,0 +1,6 @@
+# ignore build
+build
+
+# ignore test audio files that are not in assets
+*.wav
+!assets/*.wav
